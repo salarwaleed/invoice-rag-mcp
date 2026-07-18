@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+chroma_db/
+gmail_credentials.json
+gmail_token.json
+chat_history.db

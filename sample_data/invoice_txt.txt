@@ -1,0 +1,17 @@
+ACME SUPPLIES CO.
+Invoice
+
+Invoice Number: INV-48213
+Date: 2026-06-02
+Bill To: Northbridge Contracting LLC
+
+Description                Qty     Unit Price      Total
+Steel brackets (10cm)      120     $2.50           $300.00
+Delivery fee                1      $40.00          $40.00
+
+Subtotal: $340.00
+Tax (10%): $34.00
+Total Due: $374.00
+
+Payment terms: Net 30 days.
+Please remit payment to ACME Supplies Co. account on file.

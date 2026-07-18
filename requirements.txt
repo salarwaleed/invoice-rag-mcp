@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-dotenv
+google-genai
+pymupdf
+pillow
+rank-bm25
+chromadb
+pydantic
+ragas
+langchain-google-genai
+mcp
+slack-bolt
+google-auth-oauthlib
+google-api-python-client
